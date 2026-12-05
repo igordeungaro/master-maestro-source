@@ -454,3 +454,12 @@ MIT
 **Bash is all you need. Real agents are all the universe needs.**
 
 **This is not "copy the source code." This is "grasp the key designs and build it yourself."**
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: MIT License (mantida sem alterações).
+
+**Fonte original:** https://github.com/shareAI-lab/learn-claude-code
